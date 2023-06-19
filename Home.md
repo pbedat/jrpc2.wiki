@@ -1,5 +1,4 @@
-Welcome to the jrpc2 wiki!
-`
+```go
 func TestWat(t *testing.T) {
 
 	b := jhttp.NewBridge(handler.Map{
@@ -87,4 +86,5 @@ func (c *WrappedClient) connect() {
 			}
 		},
 	})
-}`
+}
+```
